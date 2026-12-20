@@ -41,7 +41,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "grounding_page",
-            "version": "14.4.0",
+            "version": "14.4.1",
             "Package": {
                 "providesPackages": {}
             }
