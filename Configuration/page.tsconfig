@@ -1,0 +1,26 @@
+# Restrict Grounding Section CE to Grounding Page doktype only (form and new content element wizard)
+[traverse(page, "doktype") != 11470]
+    TCEFORM.tt_content.CType.removeItems := addToList(grounding_section)
+[end]
+
+[traverse(page, "doktype") === 11470]
+    # Copied or translated content elements: no " (copy 1)" as header (copy v13/v14, translate v13)
+    # and no "[Translate to ...:]" prefix in header and bodytext (side effect of the same core setting)
+    TCEMAIN.table.tt_content.disablePrependAtCopy = 1
+
+    # Hide irrelevant page property tabs.
+    # Disabling all fields in a tab causes TYPO3 to hide the empty tab automatically.
+    TCEFORM.pages {
+        # Resources tab: media palette + config palette (TSconfig, tsconfig_includes)
+        media.disabled = 1
+        TSconfig.disabled = 1
+        tsconfig_includes.disabled = 1
+        # Notes tab
+        rowDescription.disabled = 1
+        # Categories tab
+        categories.disabled = 1
+    }
+[end]
+
+# Page module preview of the Grounding Section
+mod.web_layout.tt_content.preview.grounding_section = EXT:grounding_page/Resources/Private/Templates/Preview/GroundingSection.html

@@ -1,0 +1,31 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:gp="http://typo3.org/ns/ID/GroundingPage/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+    <div class="grounding-section grounding-section-faq">
+        <f:if condition="{data.header}">
+            <f:then>
+                <h2>{data.header}</h2>
+            </f:then>
+            <f:else>
+                <f:if condition="{pageTitle}">
+                    <h2>{pageTitle}: <f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.section.faq.heading" default="FAQ" /></h2>
+                </f:if>
+            </f:else>
+        </f:if>
+
+        <div class="faq-list">
+            <f:for each="{entries}" as="entry">
+                <div class="faq-item">
+                    <h3>{entry.data.entry_key}</h3>
+                    <div class="faq-answer">
+                        <p>{entry.data.entry_value -> f:format.nl2br()}</p>
+                    </div>
+                </div>
+            </f:for>
+        </div>
+
+        <gp:faqJsonLd entries="{entries}" />
+    </div>
+
+</html>

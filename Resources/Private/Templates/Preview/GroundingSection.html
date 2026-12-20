@@ -1,0 +1,42 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers"
+      xmlns:be="http://typo3.org/ns/TYPO3/CMS/Backend/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+<f:comment>Page module preview of the Grounding Section, {record} = Record API object of the content element</f:comment>
+
+<be:link.editRecord uid="{record.uid}" table="tt_content">
+    <p><strong><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:tt_content.tx_grounding_section_type.{record.tx_grounding_section_type}" /></strong></p>
+    <f:switch expression="{record.tx_grounding_section_type}">
+        <f:case value="intro">
+            <f:render section="Text" arguments="{label: 'tt_content.bodytext.groundingsection', text: record.bodytext}" />
+            <f:render section="Text" arguments="{label: 'tt_content.tx_grounding_human_notice_text', text: record.tx_grounding_human_notice_text}" />
+        </f:case>
+        <f:case value="closing">
+            <f:render section="Text" arguments="{label: 'tt_content.tx_grounding_disambiguation_text', text: record.tx_grounding_disambiguation_text}" />
+            <f:render section="Text" arguments="{label: 'tt_content.tx_grounding_trust_signals_text', text: record.tx_grounding_trust_signals_text}" />
+        </f:case>
+        <f:defaultCase>
+            <f:if condition="{record.tx_grounding_entries}">
+                <ul>
+                    <f:for each="{record.tx_grounding_entries}" as="entry">
+                        <li>
+                            <strong>{entry.entry_key}</strong>: {entry.entry_value -> f:format.crop(maxCharacters: 100, respectHtml: 0) -> f:format.htmlspecialchars()}
+                            <f:if condition="{entry.systemProperties.disabled}">(<f:translate key="LLL:EXT:core/Resources/Private/Language/locallang_core.xlf:labels.hidden" />)</f:if>
+                        </li>
+                    </f:for>
+                </ul>
+            </f:if>
+        </f:defaultCase>
+    </f:switch>
+</be:link.editRecord>
+
+<f:section name="Text">
+    <f:if condition="{text}">
+        <p>
+            <strong><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:{label}" />:</strong><br>
+            {text -> f:format.stripTags() -> f:format.htmlentitiesDecode() -> f:format.crop(maxCharacters: 300, respectHtml: 0) -> f:format.htmlspecialchars()}
+        </p>
+    </f:if>
+</f:section>
+
+</html>

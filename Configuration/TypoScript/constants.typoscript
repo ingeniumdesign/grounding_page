@@ -1,0 +1,12 @@
+# =============================================================================
+# Grounding Page Extension: TypoScript Constants
+# =============================================================================
+
+tt_content.grounding_section {
+    view {
+        # cat=tt_content.grounding_section/file; type=string; label=Path to template root (FE)
+        templateRootPath = EXT:grounding_page/Resources/Private/Templates/ContentElements/
+        # cat=tt_content.grounding_section/file; type=string; label=Path to template partials (FE)
+        partialRootPath = EXT:grounding_page/Resources/Private/Partials/ContentElements/
+    }
+}

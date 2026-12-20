@@ -1,0 +1,63 @@
+# =============================================================================
+# Grounding Page TypoScript Setup
+# The page itself is rendered by the site package (header, navigation, footer).
+# All Grounding Page output comes from the content element "Grounding Section".
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Content Element: Grounding Section (grounding_section)
+# Uses =< lib.contentElement (fluid_styled_content standard) and its layout
+# "Default", so the site package's frame and spacing apply as for any other CE.
+# templateRootPaths and partialRootPaths are extended.
+# -----------------------------------------------------------------------------
+tt_content.grounding_section =< lib.contentElement
+tt_content.grounding_section {
+    templateName = GroundingSection
+
+    # Template paths: index 11470 = extension default, 11471 = site package override
+    # All Grounding Section-specific files are in ContentElements/ subdirectory
+    templateRootPaths {
+        11470 = EXT:grounding_page/Resources/Private/Templates/ContentElements/
+        11471 = {$tt_content.grounding_section.view.templateRootPath}
+    }
+    partialRootPaths {
+        11470 = EXT:grounding_page/Resources/Private/Partials/ContentElements/
+        11471 = {$tt_content.grounding_section.view.partialRootPath}
+    }
+
+    # Introduction: the core header renders as H1 unless the editor chooses another type
+    settings.defaultHeaderType = 1
+
+    # Pass the page title to the CE template for H2 entity prefix
+    variables {
+        pageTitle = TEXT
+        pageTitle.data = page:title
+    }
+
+    dataProcessing {
+        # Load Grounding Section entries (IRRE records)
+        11470 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+        11470 {
+            table = tx_groundingpage_domain_model_entry
+            pidInList.data = field:pid
+            # Also load entries that only exist in the translation, _computed: Record API (v13+)
+            where = content_element IN ({field:uid},{field:_LOCALIZED_UID // field:_computed|localizedUid // field:uid})
+            where.insertData = 1
+            includeRecordsWithoutDefaultTranslation = 1
+            orderBy = sys_language_uid,sorting
+            as = entries
+        }
+
+        # Introduction and closing: page properties of the current page (translated)
+        11471 = ID\GroundingPage\DataProcessing\PageRecordProcessor
+        11471.as = pageRecord
+
+        # Introduction: BCP47 language for JSON-LD inLanguage
+        11472 = TYPO3\CMS\Frontend\DataProcessing\SiteLanguageProcessor
+        11472.as = siteLanguage
+
+        # Closing: version of the Grounding Page Standard
+        11473 = ID\GroundingPage\DataProcessing\SpecVersionProcessor
+        11473.as = specVersion
+    }
+}

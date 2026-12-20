@@ -1,0 +1,50 @@
+{
+    "name": "id/grounding-page",
+    "type": "typo3-cms-extension",
+    "description": "Grounding Page - A TYPO3 page type for structured, AI-readable entity pages based on the Grounding Page Standard v2.0",
+    "keywords": [
+        "typo3",
+        "grounding page",
+        "json-ld",
+        "schema.org",
+        "structured data",
+        "entity"
+    ],
+    "homepage": "https://www.ingeniumdesign.de/",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Sebastian Schmal",
+            "email": "info@ingeniumdesign.de",
+            "homepage": "https://www.ingeniumdesign.de/",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ingeniumdesign/grounding_page/issues",
+        "source": "https://github.com/ingeniumdesign/grounding_page"
+    },
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-fluid-styled-content": "^13.4 || ^14.3",
+        "typo3/cms-rte-ckeditor": "^13.4 || ^14.3"
+    },
+    "suggest": {
+        "typo3/cms-seo": "For robots meta tag support via TYPO3 SEO fields"
+    },
+    "autoload": {
+        "psr-4": {
+            "ID\\GroundingPage\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "grounding_page",
+            "version": "14.4.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

@@ -1,0 +1,65 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:gp="http://typo3.org/ns/ID/GroundingPage/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+    <div class="grounding-section grounding-section-intro">
+        <f:if condition="{data.bodytext}">
+            <div class="lead-definition">
+                <f:format.html>{data.bodytext}</f:format.html>
+            </div>
+        </f:if>
+
+        <f:if condition="{data.tx_grounding_human_notice_text}">
+            <div class="grounding-human-notice">
+                <f:format.html>{data.tx_grounding_human_notice_text}</f:format.html>
+            </div>
+        </f:if>
+
+        <f:variable name="dateFormat"><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.dateFormat" default="Y-m-d" /></f:variable>
+
+        <dl class="grounding-meta">
+            <f:if condition="{pageRecord.tx_grounding_status}">
+                <dt><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.status" default="Status" /></dt>
+                <dd>
+                    <f:switch expression="{pageRecord.tx_grounding_status}">
+                        <f:case value="active"><span class="grounding-status grounding-status-active"><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.status.active" default="Active" /></span></f:case>
+                        <f:case value="deprecated"><span class="grounding-status grounding-status-deprecated"><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.status.deprecated" default="Deprecated" /></span></f:case>
+                    </f:switch>
+                </dd>
+            </f:if>
+
+            <f:if condition="{pageRecord.crdate}">
+                <dt><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.created" default="Created" /></dt>
+                <dd>
+                    <time datetime="{pageRecord.crdate -> f:format.date(format: 'Y-m-d')}">
+                        <f:format.date format="{dateFormat}">{pageRecord.crdate}</f:format.date>
+                    </time>
+                </dd>
+            </f:if>
+
+            <f:if condition="{pageRecord.tstamp}">
+                <dt><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.updated" default="Updated" /></dt>
+                <dd>
+                    <time datetime="{pageRecord.tstamp -> f:format.date(format: 'Y-m-d')}">
+                        <f:format.date format="{dateFormat}">{pageRecord.tstamp}</f:format.date>
+                    </time>
+                </dd>
+            </f:if>
+
+            <f:if condition="{pageRecord.tx_grounding_reviewed_by} && {pageRecord.tx_grounding_last_reviewed}">
+                <dt><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.reviewed" default="Reviewed" /></dt>
+                <dd>
+                    <time datetime="{pageRecord.tx_grounding_last_reviewed -> f:format.date(format: 'Y-m-d')}">{pageRecord.tx_grounding_last_reviewed -> f:format.date(format: dateFormat)}</time>
+                </dd>
+            </f:if>
+
+            <f:if condition="{pageRecord.slug}">
+                <dt><f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.meta.id" default="ID" /></dt>
+                <dd><code>{pageRecord.slug}</code></dd>
+            </f:if>
+        </dl>
+    </div>
+
+    <gp:jsonLd page="{pageRecord}" pageUrl="{f:uri.page(pageUid: pageRecord.uid, absolute: 1)}" description="{data.bodytext}" language="{siteLanguage.hreflang}" reviewedBy="{pageRecord.tx_grounding_reviewed_by}" reviewedByType="{pageRecord.tx_grounding_reviewed_by_type}" lastReviewed="{pageRecord.tx_grounding_last_reviewed}" />
+
+</html>

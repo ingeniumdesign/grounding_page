@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Composer
+/vendor/
+composer.lock
+
+# Build
+/node_modules/
+/var/
+/.Build/

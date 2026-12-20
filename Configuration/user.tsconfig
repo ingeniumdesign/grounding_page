@@ -1,0 +1,4 @@
+# Allow Grounding Page doktype in page tree drag-and-drop
+[!compatVersion("14.0")]
+    options.pageTree.doktypesToShowInNewPageDragArea := addToList(11470)
+[end]

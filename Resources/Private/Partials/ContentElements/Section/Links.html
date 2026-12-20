@@ -1,0 +1,35 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:gp="http://typo3.org/ns/ID/GroundingPage/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+    <div class="grounding-section grounding-section-{data.tx_grounding_section_type}">
+        <f:if condition="{data.header}">
+            <f:then>
+                <h2>{data.header}</h2>
+            </f:then>
+            <f:else>
+                <f:if condition="{pageTitle}">
+                    <h2>{pageTitle}: <f:translate key="LLL:EXT:grounding_page/Resources/Private/Language/locallang.xlf:fe.section.{data.tx_grounding_section_type}.heading" /></h2>
+                </f:if>
+            </f:else>
+        </f:if>
+
+        <ul>
+            <f:for each="{entries}" as="entry">
+                <f:variable name="url" value="{f:uri.typolink(parameter: entry.data.entry_value)}" />
+                <li>
+                    <f:if condition="{url}">
+                        <f:then><f:link.typolink parameter="{entry.data.entry_value}">{entry.data.entry_key}</f:link.typolink></f:then>
+                        <f:else>{entry.data.entry_key}: {entry.data.entry_value}</f:else>
+                    </f:if>
+                </li>
+            </f:for>
+        </ul>
+
+        <f:comment>Only official profiles identify the entity (sameAs)</f:comment>
+        <f:if condition="{entityId}">
+            <gp:profilesJsonLd entries="{entries}" entityId="{entityId}" />
+        </f:if>
+    </div>
+
+</html>

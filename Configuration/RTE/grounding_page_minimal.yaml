@@ -1,0 +1,52 @@
+imports:
+  - { resource: "EXT:rte_ckeditor/Configuration/RTE/Processing.yaml" }
+  - { resource: "EXT:rte_ckeditor/Configuration/RTE/Editor/Base.yaml" }
+  - { resource: "EXT:rte_ckeditor/Configuration/RTE/Editor/Plugins.yaml" }
+
+editor:
+  config:
+    contentsCss:
+      - "EXT:rte_ckeditor/Resources/Public/Css/contents.css"
+
+    toolbar:
+      items:
+        - bold
+        - link
+        - bulletedList
+        - numberedList
+        - undo
+        - redo
+        - removeFormat
+
+    # Keep only the essentials (CKEditor plugin names, like core SysNews.yaml)
+    removePlugins:
+      - Heading
+      - BlockQuote
+      - Table
+      - TableToolbar
+      - TableProperties
+      - TableCellProperties
+      - TableCaption
+      - HorizontalLine
+      - SpecialCharacters
+      - SpecialCharactersEssentials
+      - FindAndReplace
+      - SourceEditing
+
+    # Plain links: no decorators or target options in the editor
+    link:
+      decorators: { }
+
+processing:
+  HTMLparser_db:
+    keepNonMatchedTags: 0
+    tags:
+      p: 1
+      br: 1
+      ul: 1
+      ol: 1
+      li: 1
+      b: 1
+      strong: 1
+      a:
+        allowedAttribs: 'href,title'

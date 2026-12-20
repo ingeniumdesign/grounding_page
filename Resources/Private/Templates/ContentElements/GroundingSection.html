@@ -1,0 +1,49 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:gp="http://typo3.org/ns/ID/GroundingPage/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+    <f:layout name="Default" />
+
+    <f:section name="Header">
+        <f:comment>Only the introduction uses the core header (H1 by default), the other types render their own heading</f:comment>
+        <f:if condition="{data.tx_grounding_section_type} == 'intro'">
+            <f:render partial="Header/All" arguments="{_all}" />
+        </f:if>
+    </f:section>
+
+    <f:section name="Main">
+        <f:comment>@id of the entity: default language URL of the page, or current language if hidden</f:comment>
+        <f:variable name="entityId" value="{f:uri.page(pageUid: pageRecord.uid, absolute: 1, language: '0', section: 'entity')}" />
+        <f:if condition="!{entityId}">
+            <f:variable name="entityId" value="{f:uri.page(pageUid: pageRecord.uid, absolute: 1, section: 'entity')}" />
+        </f:if>
+        <f:switch expression="{data.tx_grounding_section_type}">
+            <f:case value="intro">
+                <f:render partial="Section/Intro" arguments="{data: data, pageRecord: pageRecord, siteLanguage: siteLanguage}" />
+            </f:case>
+            <f:case value="closing">
+                <f:render partial="Section/Closing" arguments="{data: data, pageRecord: pageRecord, specVersion: specVersion}" />
+            </f:case>
+            <f:case value="faq">
+                <f:if condition="{entries}">
+                    <f:render partial="Section/Faq" arguments="{entries: entries, data: data, pageTitle: pageTitle}" />
+                </f:if>
+            </f:case>
+            <f:case value="profiles">
+                <f:if condition="{entries}">
+                    <f:render partial="Section/Links" arguments="{entries: entries, data: data, pageTitle: pageTitle, entityId: entityId}" />
+                </f:if>
+            </f:case>
+            <f:case value="links">
+                <f:if condition="{entries}">
+                    <f:render partial="Section/Links" arguments="{entries: entries, data: data, pageTitle: pageTitle}" />
+                </f:if>
+            </f:case>
+            <f:defaultCase>
+                <f:if condition="{entries}">
+                    <f:render partial="Section/Facts" arguments="{entries: entries, data: data, pageTitle: pageTitle, entityId: entityId}" />
+                </f:if>
+            </f:defaultCase>
+        </f:switch>
+    </f:section>
+</html>

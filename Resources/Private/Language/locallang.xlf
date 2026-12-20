@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-01-01T00:00:00Z" product-name="grounding_page">
+        <header/>
+        <body>
+            <!-- Page doktype -->
+            <trans-unit id="pages.doktype.groundingpage" resname="pages.doktype.groundingpage">
+                <source>Grounding Page</source>
+            </trans-unit>
+
+            <!-- Page properties tab -->
+            <trans-unit id="pages.tab.groundingpage" resname="pages.tab.groundingpage">
+                <source>Grounding Page</source>
+            </trans-unit>
+
+            <!-- Page properties: Spec version -->
+            <trans-unit id="pages.tx_grounding_spec_version" resname="pages.tx_grounding_spec_version">
+                <source>Standard Version</source>
+            </trans-unit>
+
+            <!-- Page properties: Entity Class -->
+            <trans-unit id="pages.tx_grounding_entity_class" resname="pages.tx_grounding_entity_class">
+                <source>Entity Class</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.description" resname="pages.tx_grounding_entity_class.description">
+                <source>What is the page about? Choose the matching kind, e.g. organization, person, product or place.</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group.actors" resname="pages.tx_grounding_entity_class.group.actors">
+                <source>Actors</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group.offerings" resname="pages.tx_grounding_entity_class.group.offerings">
+                <source>Offerings &amp; Systems</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group.knowledge" resname="pages.tx_grounding_entity_class.group.knowledge">
+                <source>Segments &amp; Knowledge</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group.evidence" resname="pages.tx_grounding_entity_class.group.evidence">
+                <source>Evidence</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group.context" resname="pages.tx_grounding_entity_class.group.context">
+                <source>Context</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.organization" resname="pages.tx_grounding_entity_class.organization">
+                <source>Organization – company, association, institution</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.person" resname="pages.tx_grounding_entity_class.person">
+                <source>Person – individual with a public role</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.group_or_role" resname="pages.tx_grounding_entity_class.group_or_role">
+                <source>Group or Role – e.g. team, target group</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.product" resname="pages.tx_grounding_entity_class.product">
+                <source>Product – bought as a whole</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.service" resname="pages.tx_grounding_entity_class.service">
+                <source>Service – e.g. consulting, workshop</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.tool_or_platform" resname="pages.tx_grounding_entity_class.tool_or_platform">
+                <source>Software or Platform – e.g. app, online service</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.feature" resname="pages.tx_grounding_entity_class.feature">
+                <source>Feature – part of a software product</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.segment" resname="pages.tx_grounding_entity_class.segment">
+                <source>Market Segment – e.g. CRM software</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.field_of_knowledge" resname="pages.tx_grounding_entity_class.field_of_knowledge">
+                <source>Field of Knowledge – e.g. cybersecurity</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.concept" resname="pages.tx_grounding_entity_class.concept">
+                <source>Term – e.g. VPN</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.publication" resname="pages.tx_grounding_entity_class.publication">
+                <source>Publication – e.g. book, study</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.dataset" resname="pages.tx_grounding_entity_class.dataset">
+                <source>Dataset</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.standard" resname="pages.tx_grounding_entity_class.standard">
+                <source>Standard – norm or guideline, e.g. ISO</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.method" resname="pages.tx_grounding_entity_class.method">
+                <source>Method – step-by-step approach</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.place" resname="pages.tx_grounding_entity_class.place">
+                <source>Place – e.g. city, region</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.event" resname="pages.tx_grounding_entity_class.event">
+                <source>Event – e.g. conference</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.metric" resname="pages.tx_grounding_entity_class.metric">
+                <source>Metric – e.g. score with a scale</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_entity_class.project" resname="pages.tx_grounding_entity_class.project">
+                <source>Project – with start, end and goal</source>
+            </trans-unit>
+
+            <!-- Page properties: Schema Type -->
+            <trans-unit id="pages.tx_grounding_schema_type" resname="pages.tx_grounding_schema_type">
+                <source>Schema.org Type</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.auto" resname="pages.tx_grounding_schema_type.auto">
+                <source>Automatic (based on entity class)</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Organization" resname="pages.tx_grounding_schema_type.Organization">
+                <source>Organization – company, association, institution</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Person" resname="pages.tx_grounding_schema_type.Person">
+                <source>Person – individual</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Product" resname="pages.tx_grounding_schema_type.Product">
+                <source>Product</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Service" resname="pages.tx_grounding_schema_type.Service">
+                <source>Service</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.SoftwareApplication" resname="pages.tx_grounding_schema_type.SoftwareApplication">
+                <source>SoftwareApplication – software, app</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.DefinedTerm" resname="pages.tx_grounding_schema_type.DefinedTerm">
+                <source>DefinedTerm – term, field, feature, metric</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Event" resname="pages.tx_grounding_schema_type.Event">
+                <source>Event</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Place" resname="pages.tx_grounding_schema_type.Place">
+                <source>Place – city, region, building</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.CreativeWork" resname="pages.tx_grounding_schema_type.CreativeWork">
+                <source>CreativeWork – book, study, publication</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Article" resname="pages.tx_grounding_schema_type.Article">
+                <source>Article</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.TechArticle" resname="pages.tx_grounding_schema_type.TechArticle">
+                <source>TechArticle – technical text, standard</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.Dataset" resname="pages.tx_grounding_schema_type.Dataset">
+                <source>Dataset – data collection</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.HowTo" resname="pages.tx_grounding_schema_type.HowTo">
+                <source>HowTo – instructions</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_schema_type.description" resname="pages.tx_grounding_schema_type.description">
+                <source>Classification for search engines and AI. Usually keep "Automatic", change it only if it does not fit.</source>
+            </trans-unit>
+
+            <!-- Page properties: Status -->
+            <trans-unit id="pages.tx_grounding_status" resname="pages.tx_grounding_status">
+                <source>Status</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_status.description" resname="pages.tx_grounding_status.description">
+                <source>State of the information, usually "Active". With "No status" no status is shown on the page.</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_status.none" resname="pages.tx_grounding_status.none">
+                <source>No status</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_status.active" resname="pages.tx_grounding_status.active">
+                <source>Active</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_status.deprecated" resname="pages.tx_grounding_status.deprecated">
+                <source>Deprecated</source>
+            </trans-unit>
+
+            <!-- Page properties: Fact review -->
+            <trans-unit id="pages.tx_grounding_reviewed_by" resname="pages.tx_grounding_reviewed_by">
+                <source>Reviewed by</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by.description" resname="pages.tx_grounding_reviewed_by.description">
+                <source>Who checked the facts. Shown on the page together with the review date.</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by.placeholder" resname="pages.tx_grounding_reviewed_by.placeholder">
+                <source>e.g. Jane Doe</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by_type" resname="pages.tx_grounding_reviewed_by_type">
+                <source>Reviewer Type</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by_type.description" resname="pages.tx_grounding_reviewed_by_type.description">
+                <source>Person or organization. If an organization is named, note internally who checked the facts.</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by_type.person" resname="pages.tx_grounding_reviewed_by_type.person">
+                <source>Person</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_reviewed_by_type.organization" resname="pages.tx_grounding_reviewed_by_type.organization">
+                <source>Organization</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_last_reviewed" resname="pages.tx_grounding_last_reviewed">
+                <source>Last reviewed</source>
+            </trans-unit>
+            <trans-unit id="pages.tx_grounding_last_reviewed.description" resname="pages.tx_grounding_last_reviewed.description">
+                <source>When a person last checked the facts. Only change it after a real check.</source>
+            </trans-unit>
+
+            <!-- Page properties: Optional palette -->
+            <trans-unit id="pages.palette.optional" resname="pages.palette.optional">
+                <source>Optional Fields</source>
+            </trans-unit>
+            <trans-unit id="pages.palette.review" resname="pages.palette.review">
+                <source>Fact Review</source>
+            </trans-unit>
+
+            <!-- Content element: Grounding Section -->
+            <trans-unit id="tt_content.CType.grounding_section" resname="tt_content.CType.grounding_section">
+                <source>Grounding Section</source>
+            </trans-unit>
+            <trans-unit id="tt_content.CType.grounding_section.description" resname="tt_content.CType.grounding_section.description">
+                <source>For the introduction, core facts, FAQ, profiles, references or closing of the Grounding Page.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tab.groundingsection" resname="tt_content.tab.groundingsection">
+                <source>Grounding Section</source>
+            </trans-unit>
+            <trans-unit id="tt_content.header.groundingsection" resname="tt_content.header.groundingsection">
+                <source>Heading (optional)</source>
+            </trans-unit>
+            <trans-unit id="tt_content.header.groundingsection.description" resname="tt_content.header.groundingsection.description">
+                <source>Introduction: the name as main heading, e.g. the company name. Otherwise leave empty for an automatic heading.</source>
+            </trans-unit>
+
+            <!-- Content element: Section type -->
+            <trans-unit id="tt_content.tx_grounding_section_type" resname="tt_content.tx_grounding_section_type">
+                <source>Section Type</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.description" resname="tt_content.tx_grounding_section_type.description" xml:space="preserve">
+                <source>Recommended order on the page:
+1 Introduction: name, lead sentence, info box (at the top)
+2 Core Facts: facts with label and value
+3 FAQ: questions and answers
+4 Official Profiles and Identifiers: pages of exactly this subject, e.g. LinkedIn, Wikidata
+5 References: articles, reports and other pages about the subject
+6 Closing: disambiguation, trust signals, review (at the bottom)</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.intro" resname="tt_content.tx_grounding_section_type.intro">
+                <source>1 – Introduction (start of page)</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.facts" resname="tt_content.tx_grounding_section_type.facts">
+                <source>2 – Core Facts</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.faq" resname="tt_content.tx_grounding_section_type.faq">
+                <source>3 – FAQ</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.profiles" resname="tt_content.tx_grounding_section_type.profiles">
+                <source>4 – Official Profiles and Identifiers</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.links" resname="tt_content.tx_grounding_section_type.links">
+                <source>5 – References</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_section_type.closing" resname="tt_content.tx_grounding_section_type.closing">
+                <source>6 – Closing (end of page)</source>
+            </trans-unit>
+
+            <!-- Content element: texts of introduction and closing -->
+            <trans-unit id="tt_content.bodytext.groundingsection" resname="tt_content.bodytext.groundingsection">
+                <source>Lead Sentence</source>
+            </trans-unit>
+            <trans-unit id="tt_content.bodytext.groundingsection.description" resname="tt_content.bodytext.groundingsection.description">
+                <source>Briefly explain what the subject is. Shown below the main heading and passed to search engines and AI.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.bodytext.groundingsection.placeholder" resname="tt_content.bodytext.groundingsection.placeholder">
+                <source>e.g. Example Ltd is a software company from Hamburg that develops accounting software for small businesses.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_human_notice_text" resname="tt_content.tx_grounding_human_notice_text">
+                <source>Human Notice</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_human_notice_text.description" resname="tt_content.tx_grounding_human_notice_text.description">
+                <source>Notice box below the lead sentence, only shown when filled. Not recommended, so usually leave it empty.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_disambiguation_text" resname="tt_content.tx_grounding_disambiguation_text">
+                <source>Disambiguation</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_disambiguation_text.description" resname="tt_content.tx_grounding_disambiguation_text.description">
+                <source>Clarify what the subject is not, e.g. if it could be confused with a similar name.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_disambiguation_text.placeholder" resname="tt_content.tx_grounding_disambiguation_text.placeholder">
+                <source>e.g. Example Ltd is not affiliated with Example Group, a company with a similar name.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_trust_signals_text" resname="tt_content.tx_grounding_trust_signals_text">
+                <source>Trust Signals</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_trust_signals_text.description" resname="tt_content.tx_grounding_trust_signals_text.description">
+                <source>Facts that build trust, e.g. founding year, certificates or awards.</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_trust_signals_text.placeholder" resname="tt_content.tx_grounding_trust_signals_text.placeholder">
+                <source>e.g. Founded in 2005 / ISO 9001 certified / 500+ completed projects</source>
+            </trans-unit>
+
+            <!-- Content element: IRRE entries -->
+            <trans-unit id="tt_content.tx_grounding_entries" resname="tt_content.tx_grounding_entries">
+                <source>Entries</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_grounding_entries.addItem" resname="tt_content.tx_grounding_entries.addItem">
+                <source>Add Entry</source>
+            </trans-unit>
+
+            <!-- Entry model -->
+            <trans-unit id="tx_groundingpage_domain_model_entry" resname="tx_groundingpage_domain_model_entry">
+                <source>Entry</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key" resname="tx_groundingpage_domain_model_entry.entry_key">
+                <source>Label / Question / Link text</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value" resname="tx_groundingpage_domain_model_entry.entry_value">
+                <source>Value / Answer / Web address</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.content_element" resname="tx_groundingpage_domain_model_entry.content_element">
+                <source>Grounding Section</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.facts" resname="tx_groundingpage_domain_model_entry.entry_key.facts">
+                <source>Label</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.facts.description" resname="tx_groundingpage_domain_model_entry.entry_key.facts.description">
+                <source>Short label, e.g. "Founded", "Headquarters", "Manufacturer" or "Current version". One fact per entry.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.facts.placeholder" resname="tx_groundingpage_domain_model_entry.entry_key.facts.placeholder">
+                <source>e.g. Headquarters</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.facts" resname="tx_groundingpage_domain_model_entry.entry_value.facts">
+                <source>Value</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.facts.description" resname="tx_groundingpage_domain_model_entry.entry_value.facts.description">
+                <source>Short and clear, e.g. "Hamburg" or "31.5 kg". Values that change get a date: "143 employees (as of 06/2026)".</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.facts.placeholder" resname="tx_groundingpage_domain_model_entry.entry_value.facts.placeholder">
+                <source>e.g. Hamburg, Germany</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.faq" resname="tx_groundingpage_domain_model_entry.entry_key.faq">
+                <source>Question</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.faq.description" resname="tx_groundingpage_domain_model_entry.entry_key.faq.description">
+                <source>A common question, written in full and with the name, e.g. of the company or product.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.faq.placeholder" resname="tx_groundingpage_domain_model_entry.entry_key.faq.placeholder">
+                <source>e.g. Who is the software of Example Ltd for?</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.faq" resname="tx_groundingpage_domain_model_entry.entry_value.faq">
+                <source>Answer</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.faq.description" resname="tx_groundingpage_domain_model_entry.entry_value.faq.description">
+                <source>Factual answer in full sentences. The first sentence answers the question directly.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.faq.placeholder" resname="tx_groundingpage_domain_model_entry.entry_value.faq.placeholder">
+                <source>e.g. The software of Example Ltd is aimed at small businesses with up to 50 employees.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.link" resname="tx_groundingpage_domain_model_entry.entry_key.link">
+                <source>Link text</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.link" resname="tx_groundingpage_domain_model_entry.entry_value.link">
+                <source>Web address</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.profiles.description" resname="tx_groundingpage_domain_model_entry.entry_key.profiles.description">
+                <source>Name of the platform or register, e.g. "LinkedIn", "Wikidata" or "Commercial register".</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.profiles.placeholder" resname="tx_groundingpage_domain_model_entry.entry_key.profiles.placeholder">
+                <source>e.g. LinkedIn</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.profiles.description" resname="tx_groundingpage_domain_model_entry.entry_value.profiles.description">
+                <source>Address of the official profile on another website, starting with https://.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.profiles.placeholder" resname="tx_groundingpage_domain_model_entry.entry_value.profiles.placeholder">
+                <source>e.g. https://www.linkedin.com/company/example-ltd</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.links.description" resname="tx_groundingpage_domain_model_entry.entry_key.links.description">
+                <source>Title of the page or name of the source, e.g. "Annual report 2025".</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_key.links.placeholder" resname="tx_groundingpage_domain_model_entry.entry_key.links.placeholder">
+                <source>e.g. Annual report 2025</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.links.description" resname="tx_groundingpage_domain_model_entry.entry_value.links.description">
+                <source>Full address, starting with https://. Own and other websites are possible.</source>
+            </trans-unit>
+            <trans-unit id="tx_groundingpage_domain_model_entry.entry_value.links.placeholder" resname="tx_groundingpage_domain_model_entry.entry_value.links.placeholder">
+                <source>e.g. https://www.example.com/annual-report-2025</source>
+            </trans-unit>
+
+            <!-- Frontend labels -->
+            <trans-unit id="fe.section.entries.heading" resname="fe.section.entries.heading">
+                <source>Core Facts</source>
+            </trans-unit>
+            <trans-unit id="fe.section.faq.heading" resname="fe.section.faq.heading">
+                <source>FAQ</source>
+            </trans-unit>
+            <trans-unit id="fe.section.profiles.heading" resname="fe.section.profiles.heading">
+                <source>Official Profiles and Identifiers</source>
+            </trans-unit>
+            <trans-unit id="fe.section.links.heading" resname="fe.section.links.heading">
+                <source>References</source>
+            </trans-unit>
+            <trans-unit id="fe.disambiguation.heading" resname="fe.disambiguation.heading">
+                <source>Disambiguation</source>
+            </trans-unit>
+            <trans-unit id="fe.trust_signals.heading" resname="fe.trust_signals.heading">
+                <source>Trust Signals</source>
+            </trans-unit>
+            <trans-unit id="fe.status.active" resname="fe.status.active">
+                <source>Active</source>
+            </trans-unit>
+            <trans-unit id="fe.status.deprecated" resname="fe.status.deprecated">
+                <source>Deprecated</source>
+            </trans-unit>
+
+            <!-- Frontend: Metadata block -->
+            <trans-unit id="fe.meta.status" resname="fe.meta.status">
+                <source>Status</source>
+            </trans-unit>
+            <trans-unit id="fe.meta.created" resname="fe.meta.created">
+                <source>Created</source>
+            </trans-unit>
+            <trans-unit id="fe.meta.updated" resname="fe.meta.updated">
+                <source>Updated</source>
+            </trans-unit>
+            <trans-unit id="fe.meta.reviewed" resname="fe.meta.reviewed">
+                <source>Reviewed</source>
+            </trans-unit>
+            <trans-unit id="fe.meta.id" resname="fe.meta.id">
+                <source>ID</source>
+            </trans-unit>
+            <trans-unit id="fe.meta.dateFormat" resname="fe.meta.dateFormat">
+                <source>Y-m-d</source>
+            </trans-unit>
+
+            <!-- Frontend: Review notice -->
+            <trans-unit id="fe.review.by" resname="fe.review.by">
+                <source>Facts reviewed by</source>
+            </trans-unit>
+            <trans-unit id="fe.review.date" resname="fe.review.date">
+                <source>Last reviewed by a human:</source>
+            </trans-unit>
+
+            <!-- Frontend: Spec version badge -->
+            <trans-unit id="fe.spec.badge" resname="fe.spec.badge">
+                <source>Based on the Grounding Page Standard</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
