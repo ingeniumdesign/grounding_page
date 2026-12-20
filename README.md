@@ -8,6 +8,8 @@
 
 Adds the page type "Grounding Page" and the content element "Grounding Section" to TYPO3. With them, editors build fact pages about a company, product, person or other entity according to the [Grounding Page Standard 2.0](https://groundingpage.com/spec/). The page is rendered by your site package like any other page. The extension adds the structured content and the JSON-LD.
 
+You don't need a new page: an existing About us, company or product page can become a Grounding Page and keep its URL and content. Standard 2.0 explicitly allows this.
+
 ## Requirements
 
 - TYPO3 13.4 or 14.3 with `fluid_styled_content` and `rte_ckeditor`
@@ -45,6 +47,12 @@ Then:
 | 6 – Closing | Disambiguation and trust signals, plus the fact review from the page properties |
 
 Put the Introduction first and the Closing last. Other content elements can go in between. Each translation needs its own sections. The Grounding Section is only available on Grounding Pages.
+
+### Existing About us page
+
+1. Change the page type of the About us page to "Grounding Page". URL and content stay.
+2. Enter the name of the entity (e.g. the company name) as page title, it is the name in the structured data. For the menu, use the field "Navigation Title" (e.g. "About us").
+3. Fill in the tab "Grounding Page" and add the Introduction at the top and the Closing at the end. The existing content stays in between.
 
 ## Output
 

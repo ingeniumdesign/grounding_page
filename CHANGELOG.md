@@ -4,6 +4,12 @@ All notable changes to this extension are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- README and extension description: an existing About us, company or product page can become a Grounding Page
+
 ## [14.4.0] - 2026-12-20
 
 First public release.

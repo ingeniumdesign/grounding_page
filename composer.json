@@ -1,7 +1,7 @@
 {
     "name": "id/grounding-page",
     "type": "typo3-cms-extension",
-    "description": "Grounding Page - A TYPO3 page type for structured, AI-readable entity pages based on the Grounding Page Standard v2.0",
+    "description": "Grounding Page - A TYPO3 page type for structured, AI-readable entity pages based on the Grounding Page Standard v2.0, as a new page or on an existing About us page",
     "keywords": [
         "typo3",
         "grounding page",

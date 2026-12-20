@@ -13,7 +13,7 @@
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Grounding Page',
-    'description' => 'A TYPO3 page type for structured, AI-readable entity pages based on the Grounding Page Standard v2.0',
+    'description' => 'A TYPO3 page type for structured, AI-readable entity pages based on the Grounding Page Standard v2.0, as a new page or on an existing About us page',
     'category' => 'fe',
     'author' => 'Sebastian Schmal',
     'author_email' => 'info@ingeniumdesign.de',
