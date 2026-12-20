@@ -20,6 +20,10 @@
                 <source>Standard Version</source>
                 <target>Standard-Version</target>
             </trans-unit>
+            <trans-unit id="pages.tx_grounding_spec_version.link" resname="pages.tx_grounding_spec_version.link">
+                <source>Open specification</source>
+                <target>Spezifikation öffnen</target>
+            </trans-unit>
 
             <!-- Page properties: Entity Class -->
             <trans-unit id="pages.tx_grounding_entity_class" resname="pages.tx_grounding_entity_class">

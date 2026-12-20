@@ -22,6 +22,12 @@ final class GroundingPage
     public const SPEC_VERSION = '2.0';
 
     /**
+     * Official specification of the Grounding Page Standard (English).
+     * The German version is at SPEC_URL . 'de/'.
+     */
+    public const SPEC_URL = 'https://groundingpage.com/spec/';
+
+    /**
      * Custom page doktype for Grounding Pages.
      */
     public const DOKTYPE = 11470;

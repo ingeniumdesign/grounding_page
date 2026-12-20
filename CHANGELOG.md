@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Tab "Grounding Page": button next to the standard version that opens the official specification (German backend: German version)
+
 ### Changed
 
 - Extension and page tree icon based on the logo of the Grounding Page Standard (used with permission). Light background, so it is visible in light and dark mode

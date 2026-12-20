@@ -17,6 +17,9 @@
             <trans-unit id="pages.tx_grounding_spec_version" resname="pages.tx_grounding_spec_version">
                 <source>Standard Version</source>
             </trans-unit>
+            <trans-unit id="pages.tx_grounding_spec_version.link" resname="pages.tx_grounding_spec_version.link">
+                <source>Open specification</source>
+            </trans-unit>
 
             <!-- Page properties: Entity Class -->
             <trans-unit id="pages.tx_grounding_entity_class" resname="pages.tx_grounding_entity_class">
