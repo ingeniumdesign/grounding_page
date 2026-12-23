@@ -90,7 +90,7 @@ The lead sentence uses the editor preset `grounding_page_minimal`. If your site 
 
 GPL-2.0-or-later, see [LICENSE](LICENSE).
 
-The extension icon is based on the logo of the Grounding Page Standard and is used with permission.
+The icons are based on the logo of the Grounding Page Standard and are used with permission.
 
 ## Contact
 

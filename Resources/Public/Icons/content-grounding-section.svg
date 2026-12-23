@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#4A90D9"/>
-  <rect x="10" y="14" width="16" height="4" rx="1" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="30" y="14" width="24" height="4" rx="1" fill="#FFFFFF"/>
-  <rect x="10" y="24" width="16" height="4" rx="1" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="30" y="24" width="24" height="4" rx="1" fill="#FFFFFF"/>
-  <rect x="10" y="34" width="16" height="4" rx="1" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="30" y="34" width="24" height="4" rx="1" fill="#FFFFFF"/>
-  <rect x="10" y="44" width="16" height="4" rx="1" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="30" y="44" width="24" height="4" rx="1" fill="#FFFFFF"/>
+  <rect width="64" height="64" rx="8" fill="#074284"/>
+  <path d="M13 13h38v38H13zM13 13l38 38M51 13L13 51" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+  <g fill="#FFFFFF">
+    <circle cx="13" cy="13" r="5.5"/>
+    <circle cx="51" cy="13" r="5.5"/>
+    <circle cx="13" cy="51" r="5.5"/>
+    <circle cx="51" cy="51" r="5.5"/>
+    <circle cx="32" cy="32" r="7.5"/>
+  </g>
 </svg>
